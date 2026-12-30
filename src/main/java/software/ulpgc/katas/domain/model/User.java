@@ -1,4 +1,4 @@
 package software.ulpgc.katas.domain.model;
 
-public record User() {
+public record User(String name, Gender gender, String country, int age) {
 }

@@ -1,4 +1,7 @@
 package software.ulpgc.katas.domain.model;
 
-public record UserSummary() {
+import java.util.List;
+import java.util.Map;
+
+public record UserSummary(int total, Map<String, Long> byGender, List<String> names) {
 }

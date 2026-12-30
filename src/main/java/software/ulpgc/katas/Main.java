@@ -15,8 +15,8 @@ public class Main {
                     .GET()
                     .build();
             HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
-            String body = response.body();
-            System.out.println(body);
+            String json = response.body();
+
         }
     }
 }
